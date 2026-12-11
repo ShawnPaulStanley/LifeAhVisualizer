@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Pixelated MS Sans Serif";
+  font-style: normal;
+  font-weight: 400;
+  src: url("98.css/dist/ms_sans_serif.woff2") format("woff2"),
+       url("98.css/dist/ms_sans_serif.woff") format("woff");
+}
+
+@font-face {
+  font-family: "Pixelated MS Sans Serif";
+  font-style: normal;
+  font-weight: 700;
+  src: url("98.css/dist/ms_sans_serif_bold.woff2") format("woff2"),
+       url("98.css/dist/ms_sans_serif_bold.woff") format("woff");
+}
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: #008080;
+  font-family: "Pixelated MS Sans Serif", "Microsoft Sans Serif", Tahoma, sans-serif;
+  -webkit-font-smoothing: none;
+  font-smooth: never;
+}
+
+.win95-raised {
+  background-color: #c0c0c0;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #000000;
+  border-bottom: 2px solid #000000;
+  box-shadow: inset 1px 1px 0 #dfdfdf, inset -1px -1px 0 #808080;
+}
+
+.win95-sunken {
+  border-top: 2px solid #808080;
+  border-left: 2px solid #808080;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  box-shadow: inset 1px 1px 0 #000000, inset -1px -1px 0 #dfdfdf;
+}
+
+.win95-btn {
+  background-color: #c0c0c0;
+  color: #000000;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #000000;
+  border-bottom: 2px solid #000000;
+  box-shadow: inset 1px 1px 0 #dfdfdf, inset -1px -1px 0 #808080;
+  cursor: pointer;
+}
+
+.win95-btn:hover:not(:disabled) {
+  background-color: #c8c8c8;
+}
+
+.win95-btn:active:not(:disabled),
+.win95-btn-active {
+  background-color: #d4d4d4;
+  border-top: 2px solid #000000;
+  border-left: 2px solid #000000;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  box-shadow: inset 1px 1px 0 #808080, inset -1px -1px 0 #dfdfdf;
+}
+
+.win95-btn:disabled {
+  cursor: not-allowed;
+}
+
+.win95-input {
+  background-color: #ffffff;
+  color: #000000;
+  border-top: 2px solid #808080;
+  border-left: 2px solid #808080;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  box-shadow: inset 1px 1px 0 #000000, inset -1px -1px 0 #dfdfdf;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.win95-input:focus {
+  outline: 1px dotted #000080;
+  outline-offset: -3px;
+}
+
+.win95-fieldset {
+  border: 2px groove #dfdfdf;
+  padding: 6px 8px 8px;
+}
+
+.win95-tab {
+  background-color: #b4b4b4;
+  color: #000000;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #000000;
+  border-bottom: 0;
+  cursor: pointer;
+}
+
+.win95-tab-active {
+  background-color: #c0c0c0;
+  font-weight: bold;
+  position: relative;
+  z-index: 2;
+  padding-bottom: 6px;
+  margin-bottom: -2px;
+}
