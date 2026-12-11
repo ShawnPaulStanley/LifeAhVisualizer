@@ -41,3 +41,9 @@ npm run preview
 ```bash
 npm test
 ```
+
+### Deploy to Vercel
+This repository includes [`vercel.json`](vercel.json) and automatic FFmpeg.wasm asset copying during `npm install` and `npm run build`.
+1. Import **`ShawnPaulStanley/LifeAhVisualizer`** in Vercel.
+2. Keep the detected **Vite** preset (`Build Command`: `npm run build`, `Output Directory`: `dist`).
+3. Deploy — the app runs 100% client-side over HTTPS.
